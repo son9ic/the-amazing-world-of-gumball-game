@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>the amazing world of gumball</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    overflow:hidden;
+    background:linear-gradient(to bottom,#59c7ff,#9be7ff);
+}
+
+#background{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200") center/cover;
+    filter:blur(2px);
+    transform:scale(1.05);
+}
+
+#overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.35);
+}
+
+#menu{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    color:white;
+}
+
+#title{
+    font-size:64px;
+    font-weight:bold;
+    text-shadow:4px 4px 10px black;
+    animation:float 3s ease-in-out infinite;
+}
+
+#subtitle{
+    margin-top:10px;
+    font-size:24px;
+    color:#ffe680;
+    text-shadow:2px 2px 6px black;
+}
+
+.button{
+    margin-top:20px;
+    width:250px;
+    padding:15px;
+    border:none;
+    border-radius:20px;
+    font-size:24px;
+    cursor:pointer;
+    background:#ffb347;
+    color:black;
+    font-weight:bold;
+    transition:0.2s;
+    box-shadow:0 5px 10px rgba(0,0,0,0.4);
+}
+
+.button:hover{
+    transform:scale(1.05);
+    background:#ffd166;
+}
+
+#version{
+    position:absolute;
+    bottom:10px;
+    right:15px;
+    color:white;
+    font-size:14px;
+}
+
+@keyframes float{
+    0%{transform:translateY(0px);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0px);}
+}
+</style>
+</head>
+
+<body>
+
+<div id="background"></div>
+<div id="overlay"></div>
+
+<div id="menu">
+    <div id="title">GUMBALL</div>
+    <div id="subtitle">Elmore Online</div>
+
+    <button class="button" onclick="startGame()">
+        PLAY
+    </button>
+
+    <button class="button" onclick="openSettings()">
+        SETTINGS
+    </button>
+
+    <button class="button" onclick="openCredits()">
+        CREDITS
+    </button>
+</div>
+
+<div id="version">
+    Fan Game Build v0.1
+</div>
+
+<script>
+function startGame(){
+    alert("Starting Game...");
+}
+
+function openSettings(){
+    alert("Settings Menu Coming Soon!");
+}
+
+function openCredits(){
+    alert("Made by Fans!");
+}
+</script>
+
+</body>
+</html>
